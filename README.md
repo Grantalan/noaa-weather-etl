@@ -7,8 +7,6 @@ visualization.
 
 ![NOAA](./assets/noaa1.jpg)
 
-My first ETL pipeline — open to recommendations, tips, and criticism.
-
 ---
 
 ## What it does
